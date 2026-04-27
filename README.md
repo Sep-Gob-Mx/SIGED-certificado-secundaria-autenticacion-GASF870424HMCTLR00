@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-GASF870424HMCTLR00
+GASF870424HMCTLR00
